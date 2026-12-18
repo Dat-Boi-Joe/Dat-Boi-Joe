@@ -2,7 +2,7 @@
 
 **`Software Engineer`**
 
-Welcome to my GitHub profile! I'm Joseph Waldron, a Software Engineer and Kean University graduate. I build software across the stack, from systems work in Rust and Go to WebAssembly in the browser, and I ship it with containers and CI/CD pipelines. Lately I've been deep into agentic development: building with Claude, the Model Context Protocol (MCP), and agent skills to automate real engineering workflows. Feel free to explore my repositories and my [Portfolio][website].
+Welcome to my GitHub profile! I'm Joseph Waldron, a Software Engineer and Kean University graduate. I build software across the stack, from systems work in Rust and Go to WebAssembly in the browser, and I ship it with containers and CI/CD pipelines. Feel free to explore my repositories.
 
    <p align="left">
       <a href="https://github.com/Dat-Boi-Joe?tab=followers">
